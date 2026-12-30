@@ -1,0 +1,15 @@
+{
+  "sources": [
+    "https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz"
+  ],
+  "canales_file": "canales_es.txt",
+  "playlist": null,
+  "extra_ids": [],
+  "channel_map": {},
+  "days": 4,
+  "past_hours": 6,
+  "overrides": {},
+  "custom_channels": [],
+  "custom_programmes": [],
+  "generator_info_name": "EPG personalizado (epgshare01 + filtro propio)"
+}
