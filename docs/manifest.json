@@ -1,0 +1,16 @@
+{
+  "generated_at": "2026-12-30T10:52:14.501621+00:00",
+  "sources": [
+    "https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz"
+  ],
+  "days": 4,
+  "target_channels": 78,
+  "channels": 78,
+  "programmes": 5630,
+  "window_start": "2026-12-30T04:52:14.501621+00:00",
+  "window_end": "2027-01-03T10:52:14.501621+00:00",
+  "xml_bytes": 5117502,
+  "gz_bytes": 1309685,
+  "sha256_xml": "e5165ec4b442f910f826a2b5e37150931babd17596730ca588578258895c5da4",
+  "sha256_gz": "62dd1a74785179c65d0d200aa45d4f80ee5e49e7eb2cd1d07a2d6571b3f3bd06"
+}
