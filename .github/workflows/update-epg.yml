@@ -1,0 +1,50 @@
+name: Actualizar EPG personalizado
+
+on:
+  schedule:
+    # 03:15 UTC (04:15/05:15 hora de España), tras la actualización diaria de epgshare01 (~23:39 UTC)
+    - cron: '15 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar-epg
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Generar XMLTV filtrado
+        run: |
+          if [ -f "epg-personalizado/build_epg.py" ]; then
+            SCRIPT="epg-personalizado/build_epg.py"
+          else
+            SCRIPT="build_epg.py"
+          fi
+          python "$SCRIPT" --out-dir "$GITHUB_WORKSPACE/.cache/out"
+          mkdir -p docs
+          cp "$GITHUB_WORKSPACE/.cache/out/guide.xml.gz" docs/guide.xml.gz
+          cp "$GITHUB_WORKSPACE/.cache/out/manifest.json" docs/manifest.json
+
+      - name: Publicar cambios en docs/
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/guide.xml.gz docs/manifest.json
+          if git diff --cached --quiet; then
+            echo "Sin cambios en el EPG; no se hace commit."
+          else
+            git commit -m "EPG $(date -u +%Y-%m-%d)"
+            git push
+          fi
