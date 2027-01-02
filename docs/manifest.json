@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T10:56:49.806214+00:00",
+  "generated_at": "2027-01-02T10:14:13.019443+00:00",
   "sources": [
     "https://raw.githubusercontent.com/davidmuma/EPG_dobleM/master/EPG_dobleM.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz",
@@ -14,11 +14,11 @@
   "target_channels": 305,
   "channels": 305,
   "channels_with_programmes": 293,
-  "programmes": 31253,
-  "window_start": "2027-01-01T04:56:49.806214+00:00",
-  "window_end": "2027-01-05T10:56:49.806214+00:00",
-  "xml_bytes": 25477306,
-  "gz_bytes": 5436310,
-  "sha256_xml": "12dc7cb9f77c960b067e2628672963fb64caebd1de141eac4ae69ca47f238c29",
-  "sha256_gz": "6c4717ce9eb403182dc81ca5ab134d2ff50096e04039235574d389ac131fb10b"
+  "programmes": 32916,
+  "window_start": "2027-01-02T04:14:13.019443+00:00",
+  "window_end": "2027-01-06T10:14:13.019443+00:00",
+  "xml_bytes": 27279122,
+  "gz_bytes": 5844934,
+  "sha256_xml": "b31c2b6f12628e15b9ec9ababc824a287a1def41dad58b76bce400cd68fbb862",
+  "sha256_gz": "b59defa0be7080f774b6e98248dae12c394a1a796faef806c5fe65c1da8242f0"
 }
